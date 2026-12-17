@@ -4,7 +4,7 @@
 
 const translations = {
   zh: {
-    page_title: "虾条信息科技（北京）有限公司 · 用工程与智能重塑软件体验",
+    page_title: "虾条科技",
     brand_name: "虾条科技",
     nav_solutions: "核心业务",
     nav_capabilities: "技术实力",
@@ -130,7 +130,7 @@ const translations = {
     footer_copyright: "© 2026 虾条信息科技（北京）有限公司 · 保留所有权利"
   },
   en: {
-    page_title: "Xiatiao Information Technology (Beijing) Co., Ltd. · Engineering & Intelligent Apps",
+    page_title: "Xiatiao Tech",
     brand_name: "Xiatiao Tech",
     nav_solutions: "Solutions",
     nav_capabilities: "Engineering",
