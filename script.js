@@ -12,8 +12,6 @@ const translations = {
     nav_about: "关于我们",
     nav_contact: "联系合作",
 
-    hero_badge_pill: "xiatiao.tech",
-    hero_badge_text: "虾条信息科技（北京）有限公司 · 专注 App 开发与智能化应用",
     hero_title_1: "以现代工程与 AI 智能，",
     hero_title_2: "构建下一代数字产品",
     hero_subtitle:
@@ -140,8 +138,6 @@ const translations = {
     nav_about: "About",
     nav_contact: "Contact Us",
 
-    hero_badge_pill: "xiatiao.tech",
-    hero_badge_text: "Xiatiao Information Technology (Beijing) Co., Ltd. · App Dev & AI Solutions",
     hero_title_1: "Build next-generation software",
     hero_title_2: "with modern engineering & AI",
     hero_subtitle:

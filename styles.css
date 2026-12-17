@@ -417,38 +417,6 @@ svg {
   min-width: 0;
 }
 
-.hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 14px 6px 8px;
-  border-radius: var(--radius-full);
-  background: rgba(22, 27, 34, 0.9);
-  border: 1px solid var(--border-default);
-  margin-bottom: 24px;
-  font-size: 0.84rem;
-  color: var(--fg-secondary);
-}
-
-.hero-badge-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent-green-bright);
-  box-shadow: 0 0 10px var(--accent-green-bright);
-  margin-left: 4px;
-}
-
-.hero-badge-pill {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  padding: 2px 8px;
-  border-radius: var(--radius-full);
-  background: rgba(163, 113, 247, 0.15);
-  color: #d2a8ff;
-  border: 1px solid rgba(163, 113, 247, 0.35);
-}
-
 .hero-title {
   font-size: clamp(2.4rem, 5.2vw, 4.35rem);
   font-weight: 800;
